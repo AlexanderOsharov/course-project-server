@@ -1,0 +1,89 @@
+# ==================== Python ====================
+# Файлы компиляции
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+.venv/
+ENV/
+
+# Дистрибутивы и билды
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Пип-файлы
+pip-selfcheck.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Логи
+*.log
+
+# ==================== Модели и данные ====================
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.pt
+*.pth
+
+# Датасеты и кэши
+data/raw/  
+data/processed/ 
+*.csv
+*.json 
+*.parquet
+
+# Временные файлы
+.cache/
+tmp/
+temp/
+
+# ==================== Firebase/Секреты ====================
+# Ключи Firebase Admin SDK
+serviceAccountKey*.json
+*-firebase-adminsdk-*.json
+firebase-admin*.json
+admin-sdk*.json
+
+# Файлы окружения
+.env
+.env.local
+.env.production
+.secrets
+config.yaml 
+
+# API ключи
+*.key
+*.pem
+credentials.json
+
+# ==================== Jupyter/Notebooks ====================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ==================== Системные файлы ====================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==================== Документация ====================
+docs/_build/
+
+# ==================== Проект ====================
+/database/
+/exports/
+/uploads/
